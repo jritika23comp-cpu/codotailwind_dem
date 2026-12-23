@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly Tailwind CSS practice page with custom utilities.">
+  <title>Demo Tailwind | Practice Page</title>
+  <link rel="stylesheet" href="./output.css">
+</head>
+<body class="min-h-screen bg-slate-100 text-slate-800">
+  <nav class="flex flex-wrap items-center justify-between gap-3 bg-white px-6 py-4 shadow-sm">
+    <a href="#" class="text-xl font-bold text-indigo-600">Demo Tailwind</a>
+    <span class="text-sm font-medium text-slate-500">My first Tailwind CSS practice</span>
+  </nav>
+
+  <main class="mx-auto max-w-5xl px-6 py-10">
+    <section class="py-8 text-center">
+      <p class="mb-3 text-sm font-semibold uppercase tracking-widest text-indigo-500">Learning by building</p>
+      <h1 class="demo-heading mb-4">Welcome to My Practice Page</h1>
+      <p class="mx-auto mb-7 max-w-2xl text-slate-600">
+        A small playground to practise Tailwind utility classes, custom utilities,
+        responsive layouts and hover effects.
+      </p>
+      <a href="#topics" class="demo-button inline-block transition hover:-translate-y-0.5 hover:bg-indigo-700">
+        Explore the cards
+      </a>
+    </section>
+
+    <section id="topics" class="grid grid-cols-1 gap-5 sm:grid-cols-2 md:grid-cols-3">
+      <article class="demo-card transition hover:-translate-y-1">
+        <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-orange-100 text-xl">🧱</div>
+        <h2 class="mb-2 text-lg font-bold text-indigo-600">HTML</h2>
+        <p class="text-sm leading-6 text-slate-600">Practise the structure and content of a webpage using semantic HTML.</p>
+        <span class="demo-tag mt-4 inline-block">Structure</span>
+      </article>
+
+      <article class="demo-card transition hover:-translate-y-1">
+        <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-sky-100 text-xl">🎨</div>
+        <h2 class="mb-2 text-lg font-bold text-indigo-600">CSS</h2>
+        <p class="text-sm leading-6 text-slate-600">Explore colors, spacing, typography, shadows and responsive layouts.</p>
+        <span class="demo-tag mt-4 inline-block">Styling</span>
+      </article>
+
+      <article class="demo-card transition hover:-translate-y-1">
+        <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-violet-100 text-xl">⚡</div>
+        <h2 class="mb-2 text-lg font-bold text-indigo-600">Tailwind CSS</h2>
+        <p class="text-sm leading-6 text-slate-600">Build interfaces with utility classes and create reusable custom utilities.</p>
+        <span class="demo-tag mt-4 inline-block">Utilities</span>
+      </article>
+    </section>
+
+    <section class="demo-card mt-8">
+      <h2 class="mb-2 text-xl font-bold">Practice note</h2>
+      <p class="text-sm leading-6 text-slate-600">
+        Change the colors, spacing and text in this page. Then add another custom
+        utility in <code class="rounded bg-slate-100 px-1.5 py-0.5">src/input.css</code>
+        and use it here.
+      </p>
+    </section>
+  </main>
+
+  <footer class="px-6 pb-8 text-center text-sm text-slate-500">
+    Made while learning Tailwind CSS.
+  </footer>
+</body>
+</html>
